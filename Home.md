@@ -1,1 +1,2 @@
-Welcome to the sirano wiki!
+## Summary
+1. [Installation](../Installation)
