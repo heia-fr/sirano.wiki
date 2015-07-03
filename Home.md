@@ -1,2 +1,2 @@
 ## Summary
-1. [Installation](../Installation)
+1. [Installation](Installation)
