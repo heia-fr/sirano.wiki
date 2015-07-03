@@ -39,8 +39,6 @@ bower install
 ## Other software
 These sofware are not essential to run Sirano but they help to open some files and to do some tests.
 
-The commands used to install 
-
 ### Wireshark
 The default Ubuntu package is not really up to date and it can not open VoIP Calls Flow graph. Just install the latest stable version of Wireshark maintained by the Wireshark Developers team with the following commands :
 ```shell
