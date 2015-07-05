@@ -14,6 +14,11 @@ cd sirano
 sh ./install.sh
 ````
 
+If the first command is not working just install git with this command:
+```shell
+apt-get install git
+```
+
 ## Manual installation
 The Sirano application can be installed manually on others system.
 
