@@ -149,3 +149,19 @@ data:
       - exemple   # TLD for testing RFC 2606
       - invalid   # TLD for testing RFC 2606
 ```
+
+### Special characters
+
+Domain names and name have often some special characters, this characters can be fixed to not be replaced however the other characters are anonymized, for example with the special char `-`configured, the name `sirano-test` can be replaced by `abcdef-ghij`.
+
+### Example
+
+```yaml
+data:
+  domain:
+    special-char: ["-", "_"]
+  name:
+    special-char: [" ", "-", ".", "/", "\\", "_", "*"]
+```
+
+
