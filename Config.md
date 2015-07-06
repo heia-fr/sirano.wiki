@@ -150,6 +150,33 @@ data:
       - invalid   # TLD for testing RFC 2606
 ```
 
+### Phone number formats
+
+The phone number formats can be different dependent of the country or the dial plan, this is why the format is configurable.
+
+This list is composed of regular expression that must have two group, the first one for the prefix that will be removed before to store the number, and the second one for the phone number. The list order is important because this is the first format that match an element that will be used.
+
+#### Example
+```yaml
+data:
+  phone:
+    formats:
+        - (\+|000|00)(\d{10,15}) # Complete E.164 numbers
+        - (00|0)(\d{7,11})       # Regionnal numbers
+        - ()(\d{10,15})          # Other numbers
+```
+
+### Phone digit to preserve
+
+In the configuration, you can choose the number of digits that will not be anonymized, there correspond generally to the internal number with 3 or 4 digits.
+
+#### Example
+```yaml
+data:
+  phone:
+    digit-preserved: 3
+```
+
 ### Special characters
 
 Domain names and name have often some special characters, this characters can be fixed to not be replaced however the other characters are anonymized, for example with the special char `-`configured, the name `sirano-test` can be replaced by `abcdef-ghij`.
