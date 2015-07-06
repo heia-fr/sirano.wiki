@@ -74,32 +74,13 @@ packet:
 ## Data 
 The data component loads and configure the data plugins.
 
-### IP Blocks
-
-The list of blocks is to keep an IPv4 address into the same block for example a private class B address remains an private class B address.
-
-All blocks are configurable with the CIDR notation. The longest prefix match is used to find the block this mean that the order is not used except to resolve conflict.
-
-#### Example
-```yaml
-data:
-  ip:
-    blocks:
-      - 0.0.0.0/1          # Class A network RFC 791
-      - 0.0.0.0/8          # Current network RFC 6890
-      - 10.0.0.0/8         # Private network RFC 1918
-      - 127.0.0.0/8        # Loopback RFC 6890
-      - 128.0.0.0/2        # Class B network RFC 791
-      - 169.254.0.0/16     # Link-local RFC 3927
-```
-
 ### Exclusion
 
 Each data type has an exclusion list. Values in the exclusion are not replaced this mean that the replacement values will be the same as the original values.
 
 The list order is not important.
 
-#### Exclusion
+#### Example
 
 ```yaml
 data:
@@ -120,7 +101,6 @@ data:
     exclusion:
       - ff:ff:ff:ff:ff:ff
 ```
-
 ### Find Exclusion
 
 This list of exclusions is for eliminate false positive during the validation phase because a lot of nonsensitive data are similar to the sensitive one for example a timestamps is detected as sensitive and is it not.
@@ -136,5 +116,36 @@ data:
       - 'Session ID: (\d+)'
 ```
 
+### IP Blocks
 
+The list of blocks is to keep an IPv4 address into the same block for example a private class B address remains an private class B address.
 
+All blocks are configurable with the CIDR notation. The longest prefix match is used to find the block this mean that the order is not used except to resolve conflict.
+
+#### Example
+```yaml
+data:
+  ip:
+    blocks:
+      - 0.0.0.0/1          # Class A network RFC 791
+      - 0.0.0.0/8          # Current network RFC 6890
+      - 10.0.0.0/8         # Private network RFC 1918
+      - 127.0.0.0/8        # Loopback RFC 6890
+      - 128.0.0.0/2        # Class B network RFC 791
+      - 169.254.0.0/16     # Link-local RFC 3927
+```
+### Top Level Domains (TLDs)
+
+By default the TLDs list from Mozilla is used but some TLDs are missing, additional can be added.
+
+The order of the list is not important.
+
+#### Example
+```yaml
+data:
+  domain:
+    tlds:
+      - test      # TLD for testing RFC 2606
+      - exemple   # TLD for testing RFC 2606
+      - invalid   # TLD for testing RFC 2606
+```
