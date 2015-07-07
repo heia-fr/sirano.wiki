@@ -6,4 +6,4 @@
   1. [Config](Config)
   2. [Data](Data)
 5. [Advanced configuration](Advanced configuration)
-6. Solve problems
+6. [Solve problems](Solve problems)
