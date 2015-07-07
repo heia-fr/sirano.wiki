@@ -11,12 +11,12 @@ Open your command console and execute the following commands where you want to i
 ```shell
 git clone https://github.com/heia-fr/sirano.git --depth 1
 cd sirano
-sh ./install.sh
+sudo sh ./install.sh
 ````
 
 If the first command is not working just install git with this command:
 ```shell
-apt-get install git
+sudo apt-get install git
 ```
 
 ## Manual installation
@@ -32,7 +32,7 @@ List of system packages to install :
 ### Python packages
 The Python packages can easily be installed with pip command from the Sirano application folder :
 ```shell
-pip install -r requirements.txt
+sudo pip install -r requirements.txt
 ```
 
 ### Bower packages
@@ -59,9 +59,9 @@ These sofware are not essential to run Sirano but they help to open some files a
 ### Wireshark
 The default Ubuntu package is not really up to date and it can not open VoIP Calls Flow graph. Just install the latest stable version of Wireshark maintained by the Wireshark Developers team with the following commands :
 ```shell
-add-apt-repository ppa:wireshark-dev/stable
-apt-get update
-apt-get install wireshark
+sudo add-apt-repository ppa:wireshark-dev/stable
+sudo apt-get update
+sudo apt-get install wireshark
 ```
 
 ### Atom
@@ -69,9 +69,9 @@ Atom is a new text editor developed by GitHub, it is useful to edit YAML files a
 
 To install Atom and the git-diff plugin execute the following commands :
 ```shell
-add-apt-repository ppa:webupd8team/atom
-apt-get update
-apt-get install atom
+sudo add-apt-repository ppa:webupd8team/atom
+sudo apt-get update
+sudo apt-get install atom
 apm install git-diff
 ```
 
