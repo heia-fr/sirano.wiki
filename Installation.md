@@ -41,6 +41,18 @@ To install the packages for the web report go to the folder `project/default/rep
 bower install
 ```
 
+## Updater
+
+There is no automatic updater at this time, but you can do it manually.
+
+## Manual update
+
+1. Backup the `projects` folder.
+2. Delete the `sirano` application folder.
+3. Install the new `sirano` version.
+3. Manually merge your `default` project with the new `default` one, if you have changed it.
+4. Restore all projects except the `default` project` into the `projects` folder.
+
 ## Other software
 These sofware are not essential to run Sirano but they help to open some files and to do some tests.
 
