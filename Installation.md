@@ -72,7 +72,7 @@ To install Atom and the git-diff plugin execute the following commands :
 sudo add-apt-repository ppa:webupd8team/atom
 sudo apt-get update
 sudo apt-get install atom
-apm install git-diff
+apm install language-diff
 ```
 
 ### KDiff3
